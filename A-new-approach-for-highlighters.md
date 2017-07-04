@@ -404,3 +404,6 @@ class MyHighlighter extends BaseHighlighter {
 }
 ```
 
+## Final note
+
+This new approach is the first step of the three I've in mind to makes the highlighter's infrastructure better. I've already a patch for the changes described above, plus it keep the legacy code working so we can update the highlighters incrementally.
