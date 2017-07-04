@@ -1,5 +1,3 @@
-# A new approach for highlighters
-
 ## Reasons
 
 Currently writing a highlighter for devtools is not straight forward, it's hard to understand at glance, and it has a lot of boilerplate code. This new approach is intended to solve those issues.
