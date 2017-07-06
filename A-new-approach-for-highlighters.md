@@ -384,7 +384,7 @@ class MyHighlighter extends BaseHighlighter {
 
 ```js
   /* ... */
-  [pageListener("pagehide", true])](event) {
+  [pageListener("pagehide", true)](event) {
     /* ... */
   }
 }
